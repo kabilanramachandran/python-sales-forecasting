@@ -1,5 +1,7 @@
 # Sales Forecasting — Trend, Seasonality & 6-Month Outlook
 
+> Trend first, then the numbers behind it.
+
 ![Sales Forecasting — Trend, Seasonality & 6-Month Outlook dashboard](outputs/dashboard.png)
 
 > Three years of monthly sales turned into a moving-average trend view and a 6-month forward projection for planning.
